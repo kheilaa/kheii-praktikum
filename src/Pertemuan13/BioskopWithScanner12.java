@@ -23,19 +23,29 @@ public class BioskopWithScanner12 {
                 case 1:
                     System.out.print("Masukkan nama: ");
                     nama = sc.nextLine();
-                    System.out.print("Masukkan baris: ");
-                    baris = sc.nextInt();
-                    System.out.print("Masukkan kolom: ");
-                    kolom = sc.nextInt();
-                    sc.nextLine();
 
-                    if (baris < 1 || baris > 4 || kolom < 1 || kolom > 2) {
-                        System.out.println("Nomor baris atau kolom tidak tersedia!");
-                    } else {
-                        penonton [baris - 1][kolom - 1] = nama;
-                        System.out.println("Data berhasil ditambahkan!");
-                    }
+                    do {
+                        System.out.print("Masukkan baris: ");
+                        baris = sc.nextInt();
+                        System.out.print("Masukkan kolom: ");
+                        kolom = sc.nextInt();
+                        sc.nextLine();
+
+                        if (baris < 1 || baris > 4 || kolom < 1 || kolom > 2) {
+                            System.out.println("Nomor baris atau kolom tidak tersedia!");
+                        } else if (penonton[baris - 1][kolom - 1] != null) {
+                            System.out.println("Kursi sudah terisi, silahkan pilih kursi lain!");
+                        } else {
+                            break;
+                        }
+
+                    } while (true);
+
+                    penonton[baris - 1][kolom -1] = nama;
+                    System.out.println("Data berhasil ditambahkan!");
                     break;
+                    
+
                 case 2:
                     System.out.println("\nDaftar Penonton:");
                     for (int i = 0; i < penonton.length; i++) {
@@ -45,12 +55,14 @@ public class BioskopWithScanner12 {
                         System.out.println();
                     }
                     break;
+        
                 case 3:
                     System.out.println("Program selesai.");
                     break;
                 default:
                     System.out.println("Pilihan tidak tersedia!");
             }
+            
         } while (pilihan != 3);
     }
 }
