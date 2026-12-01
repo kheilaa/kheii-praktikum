@@ -28,7 +28,13 @@ public class BioskopWithScanner12 {
                     System.out.print("Masukkan kolom: ");
                     kolom = sc.nextInt();
                     sc.nextLine();
-                    penonton[baris - 1][kolom - 1] = nama;
+
+                    if (baris < 1 || baris > 4 || kolom < 1 || kolom > 2) {
+                        System.out.println("Nomor baris atau kolom tidak tersedia!");
+                    } else {
+                        penonton [baris - 1][kolom - 1] = nama;
+                        System.out.println("Data berhasil ditambahkan!");
+                    }
                     break;
                 case 2:
                     System.out.println("\nDaftar Penonton:");
