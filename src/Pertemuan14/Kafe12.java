@@ -1,6 +1,5 @@
-package Pertemuan14;
 
-import java.util.Scanner;
+package Pertemuan14;
 
 public class Kafe12 {
 
@@ -23,16 +22,13 @@ public class Kafe12 {
         System.out.println("===========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
+    public static void ubahNama(String nama) {
+        nama = "Tamu";
+        System.out.println("Di dalam fungsi: " + nama);
+    }
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Masukkan nama pelanggan: ");
-        String nama = sc.nextLine();
-        System.out.print("Apakah Anda member? (y/n): ");
-        char member = sc.next().charAt(0);
-        System.out.print("Masukkan jam kunjungan: ");
-        int jam = sc.nextInt();
-        boolean isMember = (member == 'y' || member == 'Y');
-        Menu(nama, isMember, jam);
-        sc.close();
+        String nama = "Andi";
+        ubahNama(nama);
+        System.out.println("Di main: " + nama);
     }
 }
