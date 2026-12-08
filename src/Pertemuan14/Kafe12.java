@@ -1,5 +1,7 @@
 package Pertemuan14;
 
+import java.util.Scanner;
+
 public class Kafe12 {
 
     public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung) {
@@ -20,5 +22,17 @@ public class Kafe12 {
         System.out.println("6. Mie Goreng - Rp 18,000");
         System.out.println("===========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Masukkan nama pelanggan: ");
+        String nama = sc.nextLine();
+        System.out.print("Apakah Anda member? (y/n): ");
+        char member = sc.next().charAt(0);
+        System.out.print("Masukkan jam kunjungan: ");
+        int jam = sc.nextInt();
+        boolean isMember = (member == 'y' || member == 'Y');
+        Menu(nama, isMember, jam);
+        sc.close();
     }
 }
