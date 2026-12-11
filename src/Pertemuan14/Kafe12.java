@@ -35,8 +35,7 @@ public class Kafe12 {
         int pilihanMenu = sc.nextInt();
         System.out.print("Masukkan jumlah item yang ingin dipesan: ");
         int banyakItem = sc.nextInt();
-        int totalBayar = hitungTotalHarga12(pilihanMenu, banyakItem);
-        System.out.println("Total harga untuk pesanan Anda: Rp " + totalBayar);
+        hitungTotalHarga12(pilihanMenu, banyakItem);
         sc.close();
     }
 }
