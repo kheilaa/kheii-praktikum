@@ -6,7 +6,7 @@ public class PengunjungCafe12 {
         for ( String nama : namaPengunjung) {
             System.out.println(nama);
         }
-    }
+     }
     public static void main(String[] args) {
         daftarPengunjung("Ali", "Budi", "Citra");
         System.out.println();
