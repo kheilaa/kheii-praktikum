@@ -25,7 +25,6 @@ public class Kafe12 {
     public static int hitungTotalHarga12(int pilihanMenu, int banyakItem) {
         int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
         int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
-        return hargaTotal;
     }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
