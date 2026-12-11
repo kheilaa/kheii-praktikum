@@ -1,11 +1,11 @@
-
 package Pertemuan14;
+
+import java.util.Scanner;
 
 public class Kafe12 {
 
     public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
-
         if (isMember) {
             System.out.println("Anda adalah member, dapatkan diskon 10% untuk setiap pembelian!");
         }
@@ -22,13 +22,21 @@ public class Kafe12 {
         System.out.println("===========================");
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
-    public static void ubahNama(String nama) {
-        nama = "Tamu";
-        System.out.println("Di dalam fungsi: " + nama);
+    public static int hitungTotalHarga12(int pilihanMenu, int banyakItem) {
+        int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
+        int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
+        return hargaTotal;
     }
     public static void main(String[] args) {
-        String nama = "Andi";
-        ubahNama(nama);
-        System.out.println("Di main: " + nama);
+        Scanner sc = new Scanner(System.in);
+        Menu("Andi", true, 15);
+        
+        System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
+        int pilihanMenu = sc.nextInt();
+        System.out.print("Masukkan jumlah item yang ingin dipesan: ");
+        int banyakItem = sc.nextInt();
+        int totalBayar = hitungTotalHarga12(pilihanMenu, banyakItem);
+        System.out.println("Total harga untuk pesanan Anda: Rp " + totalBayar);
+        sc.close();
     }
 }
