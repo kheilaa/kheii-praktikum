@@ -23,8 +23,12 @@ public class Kafe12 {
     }
     public static int hitungTotalHarga12(int pilihanMenu, int banyakItem) {
         int[] hargaItems = {15000, 20000, 22000, 12000, 10000, 18000};
-        int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
-        return hargaTotal;
+
+        if (pilihanMenu < 1 || pilihanMenu > 6) {
+            System.out.println("Menu tidak tersedia");
+            return 0;
+        }
+        return hargaItems[pilihanMenu - 1] * banyakItem;
     }
 
     public static void main(String[] args) {
