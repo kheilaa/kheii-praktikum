@@ -3,7 +3,6 @@ package Pertemuan14;
 import java.util.Scanner;
 
 public class KubusLimas12 {
-
     static int luasPersegi(int s) {
         return s * s;
     }
@@ -35,32 +34,26 @@ public class KubusLimas12 {
                     int s1 = sc.nextInt();
                     System.out.println("Luas persegi: " + luasPersegi(s1));
                     break;
-
                 case 2:
                     System.out.print("Masukkan sisi kubus: ");
                     int s2 = sc.nextInt();
                     System.out.println("Volume kubus: " + volumeKubus(s2));
                     break;
-
                 case 3:
                     System.out.print("Masukkan sisi kubus: ");
                     int s3 = sc.nextInt();
-                    System.out.println("Luas permukaan kubus: "
-                            + luasPermukaanKubus(s3));
+                    System.out.println("Luas permukaan kubus: " + luasPermukaanKubus(s3));
                     break;
-
                 case 4:
                     System.out.print("Masukkan sisi alas limas: ");
                     int s4 = sc.nextInt();
                     System.out.print("Masukkan tinggi limas: ");
                     int t = sc.nextInt();
-                    System.out.println("Volume limas persegi: "
-                            + volumeLimasPersegi(s4, t));
+                    System.out.println("Volume limas persegi: " + volumeLimasPersegi(s4, t));
                     break;
                 case 0:
                     System.out.println("Program selesai. Terima kasih!");
                     break;
-
                 default:
                     System.out.println("Pilihan tidak tersedia!");
             }
