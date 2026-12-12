@@ -1,35 +1,35 @@
 package Pertemuan14;
 
-import java.util.Scanner;
-
 public class HitungBalokDenganFungsi12 {
-    static int hitungLuas(int pjg, int lb) {
-        int luas = pjg * lb;
-        return luas;
+
+    static int hitungLuas(int p, int l) {
+        return p * l;
     }
-    static int hitungVolume(int tinggi, int a, int b) {
-        int volume = hitungLuas(a, b) * tinggi;
-        return volume;
+    static int hitungVolume(int t, int p, int l) {
+        return hitungLuas(p, l) * t;
+    }
+    static int hitungLuasPermukaanBalok(int p, int l, int t) {
+        return 2 * (hitungLuas(p, l) + hitungLuas(p, t) + hitungLuas(l, t));
     }
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        int p, l, t, L, vol;
 
-        System.out.println("Masukkan panjang:");
-        p = input.nextInt();
+        System.out.println("=== BALOK 1 ===");
+        System.out.println("Luas Persegi Panjang: " + hitungLuas(4, 3));
+        System.out.println("Volume Balok: " + hitungVolume(5, 4, 3));
+        System.out.println("Luas Permukaan: " + hitungLuasPermukaanBalok(4, 3, 5));
 
-        System.out.println("Masukkan lebar:");
-        l = input.nextInt();
+        System.out.println();
 
-        System.out.println("Masukkan tinggi:");
-        t = input.nextInt();
+        System.out.println("=== BALOK 2 ===");
+        System.out.println("Luas Persegi Panjang: " + hitungLuas(6, 4));
+        System.out.println("Volume Balok: " + hitungVolume(3, 6, 4));
+        System.out.println("Luas Permukaan: " + hitungLuasPermukaanBalok(6, 4, 3));
 
-        L = hitungLuas(p, l);
-        System.out.println("Luas Persegi Panjang adalah " + L);
+        System.out.println();
 
-        vol = hitungVolume(t, p, l);
-        System.out.println("Volume Balok adalah " + vol);
-
-        input.close();
+        System.out.println("=== BALOK 3 ===");
+        System.out.println("Luas Persegi Panjang: " + hitungLuas(5, 5));
+        System.out.println("Volume Balok: " + hitungVolume(2, 5, 5));
+        System.out.println("Luas Permukaan: " + hitungLuasPermukaanBalok(5, 5, 2));
     }
 }
